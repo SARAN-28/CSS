@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day1</title>
+    <link rel="icon" href="./css logo.png">
+    <link rel="stylesheet" href="./style.css">
+    <!-- <style>
+        p {
+            color: violet;
+            font-size: 20px;
+        }
+    </style> -->
+</head>
+
+<body>
+
+    <!-- Inline CSS -->
+    <h1 style="color: crimson; font-size: 30px;">Welcome to CSS-Cascading Style Sheets</h1>
+    <hr>
+
+    <!-- Internal CSS -->
+    <p>CSS is a language used to style and format the HTML documents</p>
+    <hr>
+
+    <!-- External CSS -->
+    <h3>It control how elements are appears on the web page</h3>
+    <hr>
+    <hr>
+
+    <!-- Universal Selector -->
+    <p>This is Universal Selector. All elements on the page using "*"</p>
+    <hr>
+
+    <!-- Element Selector -->
+    <h1>This is Element Selector. Using all HTML elements using like "p,h1" </h1>
+    <hr>
+
+    <!-- Class Selector -->
+    <div class="hi">
+        <p>This is Class Selector. All elements in class="hi" using "."</p>
+    </div>
+    <hr>
+
+    <!-- Id Selector -->
+    <div id="hello">
+        <p>This is Id Selector. All elements in id="hello" using "#"</p>
+    </div>
+    <hr>
+
+    <!-- Grouping Selector -->
+    <p>Apply for multiple element selector </p>
+    <span>Good Morning</span>
+    <h4>Good Afternoon</h4>
+    <h5>Good Evening</h5>
+    <hr>
+
+    <!-- Descendant Selector -->
+    <div class="container">
+        <p>Good Morning</p>
+        <div>
+            <p>Good Evening</p>
+            <h6>Welcome all of you</h6>
+        </div>
+    </div>
+    <hr>
+
+    <!-- Child Selector -->
+    <div class="greetings">
+        <p>Welcome everybody</p>
+        <div>
+            <p>Welcome you all</p>
+        </div>
+    </div>
+    <hr>
+
+    <!-- Adjacent Siblings Selector -->
+    <div class="adj">
+        <h2>Welcome</h2>
+        <p>Good Morning</p>
+        <p>Good Afternoon</p>
+        <p>Good Evening</p>
+        <p>Good Night</p>
+    </div>
+    <hr>
+
+    <!-- General Siblings Selector -->
+    <div class="sib">
+        <h2>Welcome</h2>
+        <p>Good Morning</p>
+        <p>Good Afternoon</p>
+        <p>Good Evening</p>
+        <p>Good Night</p>
+    </div>
+    <hr>
+
+    <!-- Attribute Selectors -->
+    <input type="text">
+    <input type="password">
+    <br>
+    <hr>
+    <hr>
+
+    <!-- Pseudo Class Selectors -->
+    <a href="#">Home</a> <br> <!-- Hover -->
+    <hr>
+    <button>Click me</button> <br> <!-- Active -->
+    <hr>
+    <input type="text" placeholder="Focus on me"> <!-- Focus -->
+    <hr>
+    <div class="fc">
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+    </div>
+    <hr>
+    <div class="lc">
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+    </div>
+    <hr>
+    <div class="nc">
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+        <p>Hello</p>
+    </div>
+    <hr>
+    <!-- not -->
+    <div class="not">
+        <p class="Good">Good Morning to everybody</p>
+        <p>This is a not selector from pseudo class</p>
+    </div>
+    <hr>
+    <!-- Checked -->
+    <div class="check">
+        <input type="checkbox" checked>Checked Box
+        <input type="checkbox">Unchecked Box
+    </div>
+    <hr>
+    <!-- Disabled -->
+    <div class="dis">
+        <input type="text" value="not editable" disabled>
+        <input type="text" value="editable ">
+    </div>
+    <hr>
+    <!-- Enabled -->
+    <div class="enab">
+        <input type="text" value="enabled">
+        <input type="text" value="dis enabled" disabled>
+    </div>
+    <hr>
+    <!-- First-of-type -->
+    <div class="fot">
+        <p>First paragraph (red).</p>
+        <p>Second paragraph.</p>
+    </div>
+    <hr>
+    <!-- Last-of-type -->
+    <div class="lot">
+        <p>First paragraph.</p>
+        <p>Second paragraph.</p>
+        <p>Third paragraph.(Green)</p>
+    </div>
+    <hr>
+    <!-- nth-of-type -->
+    <div class="nthot">
+        <p>First paragraph.</p>
+        <p>Second paragraph. (Blue)</p>
+        <p>Third paragraph.</p>
+    </div>
+    <hr>
+    <hr>
+    <!-- Pseudo Element Selectors -->
+    <!-- Before and After -->
+    <div class="pseudo-element">
+        <h1>name is</h1>
+    </div>
+    <hr>
+    <!-- First Letter -->
+    <div class="fl">
+        <p>This is used to style the First Letter</p>
+    </div>
+    <hr>
+    <!-- First Line -->
+    <div class="fline">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Corrupti vel ipsam enim praesentium, cumque iure
+            architecto ut necessitatibus, fugit obcaecati quo natus accusamus laborum. Magni alias eligendi odio non
+            aliquid.
+        </p>
+    </div>
+    <hr>
+    <!-- Selection -->
+    <div class="select">
+        <p>This is the Selection in Pesudo Element Selectors , When you select the text it will work </p>
+    </div>
+    <hr>
+    <!-- Place holder -->
+    <div class="pholder">
+        <input type="text" placeholder="Enter yoour name">
+    </div>
+    <hr>
+    <!-- Marker -->
+    <div class="mark">
+        <ul>
+            <li>Style the list item</li>
+            <li>Style the list item</li>
+        </ul>
+    </div>
+    <hr>
+    <!-- Back Drop -->
+    <div class="bdrop">
+        <video controls wwidth="300"  src="./Madharaasi Tamil Trailer _ Sivakarthikeyan _ A.R.Murugadoss _ Anirudh _ Sri Lakshmi Movies.mp4"></video>
+    </div>
+</body>
+
+</html>

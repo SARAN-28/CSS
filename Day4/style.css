@@ -1,0 +1,29 @@
+.btn{
+    padding: 50px;
+} 
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing:border-box;
+}
+
+
+.box{
+    border: 2px solid red;
+    width: 150px;
+    height: 100px;
+    padding: 50px;
+
+}
+
+.box2{
+    height: 100px;
+    width: 200px;
+    border: 2px solid tomato;
+    text-align: justify;
+    overflow: scroll;
+    text-decoration:line-through;
+    text-transform: capitalize;
+
+}

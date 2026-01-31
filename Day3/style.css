@@ -1,0 +1,39 @@
+/* CSS Priority */
+h1 {
+    color: chartreuse;
+}
+
+div h1,p,span {
+    color: turquoise;
+}
+
+/* Hover */
+.btn {
+    color: red;
+    height: 30px;
+    width: 60px;
+}
+.btn:hover {
+    color: aqua;
+    background-color: black;
+    height: 50px;
+    width: 100px;
+}
+
+/* Border */
+.border {
+    height: 50px;
+    width: 100px;
+    border: 10px solid tomato;
+    border: 5px dotted purple;
+    border: 7px double powderblue;
+}
+
+/* Margin */
+.mar {
+    height: 30px;
+    width: 50px;
+    border: 2px solid red;
+    margin-bottom: 500px;
+    padding: 20px;
+}

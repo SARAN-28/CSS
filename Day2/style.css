@@ -1,0 +1,12 @@
+*{
+    background-image: url('./pexels-sidesimagery-3106799.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1{
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgba(252, 17, 17, 0.582);
+}

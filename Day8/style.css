@@ -1,0 +1,112 @@
+/* Flex shrink using Flex Basics */
+/* .fshrink{
+    display: flex;
+    width: 300px;
+    border: 3px solid black;
+}
+.shrink{
+    flex-basis: 200px;
+}
+.Box1{
+    background-color: green;
+    flex-shrink: 1;
+}
+.Box2{
+    background-color: yellow;
+    flex-shrink: 8;
+}
+.Box3{
+    background-color: red;
+    flex-shrink: 1;
+} */
+
+
+/* Flex order */
+/* .forder{
+    display: flex;
+    width: 300px;
+    border: 3px solid black;
+}
+.shrinks{
+    flex-basis: 200px;
+}
+.Boxx1{
+    background-color: pink;
+    order: 4;
+}
+.Boxx2{
+    background-color: orange;
+    order: 5;
+}
+.Boxx3{
+    background-color: royalblue;
+    order: 3;
+}
+.Boxx4{
+    background-color: purple;
+    order: 1;
+}
+.Boxx5{
+    background-color: powderblue;
+    order: 2;
+} */
+
+
+/* Grid Column, Row and Row-Column*/
+.grid{
+    display: grid;
+    border: 2px solid black;
+    width: 100%;
+    height: 100vh;
+
+    /* grid-template-columns: 100px 200px 300px;
+    grid-template-columns: repeat(4,200px) ;
+    grid-template-columns: repeat(4,200px) 100px 100px;
+    grid-template-columns: 1fr 5fr 1fr;
+    grid-template-columns: repeat(3,1fr) 3fr; 
+    grid-template-columns: repeat(3,minmax(100px,1fr));
+    row-gap: 5px;
+    column-gap: 5px; */
+
+    /* grid-template-rows: 100px 200px 300px 400px 500px;
+    grid-template-rows: repeat(3,300px);
+    grid-template-rows: repeat(3,200px) 50px 100px;
+    grid-template-rows: 1fr 5fr 2fr;
+    grid-template-rows: repeat(5,2fr);
+    grid-template-rows: repeat(3,3fr)1fr 5fr;
+    grid-template-rows: repeat(3,minmax(100px,1fr));
+    row-gap: 5px; */
+
+    grid-template: repeat(3,1fr)/repeat(3,1fr);
+    row-gap: 10px;
+    column-gap: 10px;
+
+}
+.Box1{
+    background-color: green;
+}
+.Box2{
+    background-color: yellow;
+}
+.Box3{
+    background-color: red;
+}
+.Box4{
+    background-color: blue;
+}
+.Box5{
+    background-color: purple;
+}
+.Box6{
+    background-color: lightcoral;
+}
+.Box7{
+    background-color: olivedrab;
+}
+.Box8{
+    background-color: grey;
+}
+.Box9{
+    background-color: aqua;
+}
+
